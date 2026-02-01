@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Test — TEST UNIT 01</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="stage is-playing">
+    <div class="stage__bg" aria-hidden="true"></div>
+    <div class="stage__canvas" id="scene">
+      <div class="canvas__bg"></div>
+      <div class="canvas__ellipse"></div>
+      <div class="canvas__smoke"></div>
+      <div class="canvas__crate-glow"></div>
+      <div class="canvas__crate">
+        <img src="assets/crate.png" alt="TEST UNIT 01" class="canvas__crate-img">
+      </div>
+      <div class="canvas__outline canvas__outline--left">
+        <svg xmlns="http://www.w3.org/2000/svg" width="339" height="405" viewBox="0 0 340 406" fill="none" aria-hidden="true">
+          <defs>
+            <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientTransform="matrix(-195.32 0 9.59834 -1903.29 315.161 203)" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#30E0FF"/>
+              <stop offset="1" stop-color="#0088DD"/>
+            </radialGradient>
+          </defs>
+          <path d="M313.962 43.5851V22.1959C313.962 18.5568 311.985 15.2049 308.801 13.4442L287.645 1.74839C286.164 0.929538 284.499 0.5 282.807 0.5H139C136.422 0.5 133.945 1.49495 132.083 3.27733L117.07 17.6534C115.1 19.5397 113.986 22.1487 113.986 24.8761V162.347C113.986 165.075 112.872 167.684 110.903 169.57L92.3897 187.297C90.5284 189.08 88.0507 190.074 85.4736 190.074H10.5C4.97716 190.074 0.5 194.552 0.5 200.074V305.964C0.5 308.692 1.61397 311.301 3.58385 313.187L26.0961 334.744C27.9575 336.526 30.4351 337.521 33.0123 337.521H89.4881C95.0109 337.521 99.4881 341.998 99.4881 347.521V380.645C99.4881 383.373 100.602 385.982 102.572 387.868L118.085 402.723C119.946 404.505 122.424 405.5 125.001 405.5H339.5" stroke="url(#paint0_radial)" stroke-width="1" style="mix-blend-mode: plus-lighter"/>
+        </svg>
+      </div>
+      <div class="canvas__outline canvas__outline--right">
+        <svg xmlns="http://www.w3.org/2000/svg" width="339" height="405" viewBox="0 0 340 406" fill="none" aria-hidden="true">
+          <defs>
+            <radialGradient id="paint0_radial_2" cx="0" cy="0" r="1" gradientTransform="matrix(-195.32 0 9.59834 -1903.29 315.161 203)" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#30E0FF"/>
+              <stop offset="1" stop-color="#0088DD"/>
+            </radialGradient>
+          </defs>
+          <path d="M313.962 43.5851V22.1959C313.962 18.5568 311.985 15.2049 308.801 13.4442L287.645 1.74839C286.164 0.929538 284.499 0.5 282.807 0.5H139C136.422 0.5 133.945 1.49495 132.083 3.27733L117.07 17.6534C115.1 19.5397 113.986 22.1487 113.986 24.8761V162.347C113.986 165.075 112.872 167.684 110.903 169.57L92.3897 187.297C90.5284 189.08 88.0507 190.074 85.4736 190.074H10.5C4.97716 190.074 0.5 194.552 0.5 200.074V305.964C0.5 308.692 1.61397 311.301 3.58385 313.187L26.0961 334.744C27.9575 336.526 30.4351 337.521 33.0123 337.521H89.4881C95.0109 337.521 99.4881 341.998 99.4881 347.521V380.645C99.4881 383.373 100.602 385.982 102.572 387.868L118.085 402.723C119.946 404.505 122.424 405.5 125.001 405.5H339.5" stroke="url(#paint0_radial_2)" stroke-width="1" style="mix-blend-mode: plus-lighter"/>
+        </svg>
+      </div>
+      <div class="canvas__stars canvas__stars--left">
+        <img src="assets/stars.svg" alt="" width="78" height="22">
+      </div>
+      <div class="canvas__stars canvas__stars--right">
+        <img src="assets/stars.svg" alt="" width="78" height="22">
+      </div>
+      <div class="canvas__rects canvas__rects--left">
+        <img src="assets/rects.svg" alt="" width="30" height="120">
+      </div>
+      <div class="canvas__rects canvas__rects--right">
+        <img src="assets/rects.svg" alt="" width="30" height="120">
+      </div>
+      <button type="button" class="canvas__btn canvas__btn--primary">Test new case mechanics</button>
+      <button type="button" class="canvas__btn canvas__btn--secondary">
+        <img src="assets/btn-icon.svg" alt="" width="32" height="32">
+        <span>Join Test & Get Bonus</span>
+      </button>
+      <div class="canvas__panel">
+        <div class="canvas__panel-inner">
+          <p class="canvas__panel-title">You've been <span class="canvas__panel-highlight">selected</span> for an exclusive case test</p>
+          <p class="canvas__panel-desc">We're testing new case mechanics. Your access expires in <span class="canvas__panel-highlight" id="minutes-left">14</span> minutes</p>
+        </div>
+      </div>
+      <div class="canvas__label canvas__label--access">
+        <span>ACCESS CODE</span>
+        <span>VALID FOR:</span>
+      </div>
+      <div class="canvas__timer">
+        <span>14:00</span>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer__lang">
+      <button type="button" class="footer__lang-btn is-active">EN</button>
+      <button type="button" class="footer__lang-btn">PL</button>
+      <button type="button" class="footer__lang-btn">DK</button>
+    </div>
+    <span class="footer__age">18+</span>
+    <nav class="footer__nav">
+      <a href="#" class="footer__link">Terms of Service</a>
+      <a href="#" class="footer__link">User Agreement</a>
+      <a href="#" class="footer__link">FAQ</a>
+    </nav>
+  </footer>
+
+  <script>
+    (function() {
+      var DESIGN_WIDTH = 1920;
+      var DESIGN_HEIGHT = 1080;
+      var stage = document.querySelector('.stage');
+      var timerEl = document.querySelector('.canvas__timer span');
+      var minutesEl = document.getElementById('minutes-left');
+
+      function fitCanvas() {
+        if (!stage) return;
+        var w = window.innerWidth;
+        var h = window.innerHeight;
+        var scale = Math.min(1, w / DESIGN_WIDTH, h / DESIGN_HEIGHT);
+        stage.style.setProperty('--canvas-scale', String(scale));
+      }
+
+      fitCanvas();
+      window.addEventListener('resize', fitCanvas);
+
+      if (!timerEl) return;
+      var totalSeconds = 14 * 60;
+      var initialSeconds = 14 * 60;
+      setTimeout(function() {
+        setInterval(function() {
+          totalSeconds--;
+          if (totalSeconds < 0) totalSeconds = initialSeconds;
+          var m = Math.floor(totalSeconds / 60);
+          var s = totalSeconds % 60;
+          timerEl.textContent = m + ':' + (s < 10 ? '0' : '') + s;
+          if (minutesEl) minutesEl.textContent = String(m);
+        }, 1000);
+      }, 4800);
+    })();
+  </script>
+</body>
+</html>

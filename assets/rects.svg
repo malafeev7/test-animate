@@ -1,0 +1,24 @@
+<svg width="30" height="120" viewBox="0 0 30 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="107.984" width="29" height="11.5161" rx="5.75806" stroke="url(#paint0_radial_13_300)" style="mix-blend-mode:plus-lighter"/>
+<rect x="0.5" y="83.0322" width="29" height="11.5161" rx="5.75806" stroke="url(#paint1_radial_13_300)" style="mix-blend-mode:plus-lighter"/>
+<rect x="0.5" y="25.4517" width="29" height="11.5161" rx="5.75806" stroke="url(#paint2_radial_13_300)" style="mix-blend-mode:plus-lighter"/>
+<rect x="0.5" y="0.5" width="29" height="11.5161" rx="5.75806" stroke="url(#paint3_radial_13_300)" style="mix-blend-mode:plus-lighter"/>
+<defs>
+<radialGradient id="paint0_radial_13_300" cx="0" cy="0" r="1" gradientTransform="matrix(-16.2995 0 0.800984 -54.1197 26.7585 113.742)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#30E0FF"/>
+<stop offset="1" stop-color="#0088DD"/>
+</radialGradient>
+<radialGradient id="paint1_radial_13_300" cx="0" cy="0" r="1" gradientTransform="matrix(-16.2995 0 0.800984 -54.1197 26.7585 88.7903)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#30E0FF"/>
+<stop offset="1" stop-color="#0088DD"/>
+</radialGradient>
+<radialGradient id="paint2_radial_13_300" cx="0" cy="0" r="1" gradientTransform="matrix(-16.2995 0 0.800984 -54.1197 26.7585 31.2097)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#30E0FF"/>
+<stop offset="1" stop-color="#0088DD"/>
+</radialGradient>
+<radialGradient id="paint3_radial_13_300" cx="0" cy="0" r="1" gradientTransform="matrix(-16.2995 0 0.800984 -54.1197 26.7585 6.25806)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#30E0FF"/>
+<stop offset="1" stop-color="#0088DD"/>
+</radialGradient>
+</defs>
+</svg>
